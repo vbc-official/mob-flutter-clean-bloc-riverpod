@@ -1,0 +1,17 @@
+{
+  "name": "mob-flutter-clean-bloc-riverpod",
+  "displayName": "Flutter Clean Architecture with Riverpod or BLoC State Management (Clean Architecture trong Flutter với Riverpod hoặc BLoC)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mob-flutter-clean-bloc-riverpod",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Flutter Clean Architecture with Riverpod or BLoC State Management | Clean Architecture trong Flutter với Riverpod hoặc BLoC - Tổ chức ứng dụng Flutter dễ mở rộng theo các tầng Clean",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply mob-flutter-clean-bloc-riverpod (Clean Architecture trong Flutter với Riverpod hoặc BLoC) to my current task",
+    "Validate inputs and checklist for mob-flutter-clean-bloc-riverpod"
+  ]
+}
